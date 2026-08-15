@@ -111,6 +111,22 @@
                 those choices at any time from the App. Pray First+ removes ads.
             </p>
 
+            <h3>Usage Analytics</h3>
+            <p>
+                Pray First uses Google Analytics for Firebase to understand how the App is used, so
+                we can improve it. It records which screens you open, how long you spend on them,
+                and a small number of feature events &mdash; starting or finishing a prayer,
+                finishing a daily lesson, starting audio, and tapping a Pray First+ offer. The
+                Google SDK also collects an app instance identifier, device model, operating system
+                version, language and an approximate region derived from your IP address.
+            </p>
+            <p>
+                <strong>It records that a screen was opened, never what is on it.</strong> Your
+                journal entries, prayers, reflections, check-in notes and saved verses are not sent
+                to analytics, and neither is your name or email address. Analytics is disabled
+                entirely in our development and screenshot builds, so only real usage is measured.
+            </p>
+
             <h3>Purchases</h3>
             <p>
                 Pray First+ subscriptions are processed by Google Play Billing. We receive the
@@ -140,9 +156,9 @@
                 Some things are worth stating plainly, because other apps in this category do them:
             </p>
             <ul>
-                <li><strong>No analytics or crash-reporting SDK.</strong> The App does not include
-                    Firebase Analytics, Crashlytics or any comparable product. We do not receive
-                    usage analytics or crash reports from your device.</li>
+                <li><strong>No crash-reporting SDK.</strong> The App does not include
+                    Crashlytics or any comparable product, so we do not receive crash reports or
+                    stack traces from your device.</li>
                 <li><strong>No accessibility service.</strong> Earlier development builds included
                     an optional "App Lock" that used Android's AccessibilityService to detect when
                     a blocked app opened. <strong>That feature was removed before release</strong>,
@@ -163,14 +179,15 @@
                 <li>To operate prayer parties, if you join one</li>
                 <li>To unlock and restore Pray First+</li>
                 <li>To serve and measure ads on the free tier, per your consent choices</li>
+                <li>To measure which features are used and where people get stuck, so we can improve the App</li>
                 <li>To keep the App secure, diagnose faults and meet legal obligations</li>
             </ul>
 
             <h2>Sharing and Disclosure</h2>
             <p>
                 We share information only with the service providers needed to run the App: Google
-                (Firebase Authentication, Cloud Firestore, Google Sign-In, Google Mobile Ads and
-                Play Billing) and our content host for audio delivery. Each processes data under
+                (Firebase Authentication, Cloud Firestore, Google Sign-In, Google Analytics for
+                Firebase, Google Mobile Ads and Play Billing) and our content host for audio delivery. Each processes data under
                 its own terms. We may also disclose information where required by law, or to
                 protect our rights or the safety of users. We do not sell your data.
             </p>
